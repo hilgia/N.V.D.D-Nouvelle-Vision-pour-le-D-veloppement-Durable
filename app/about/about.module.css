@@ -1,0 +1,95 @@
+.page { padding-top: 80px; }
+
+.hero {
+  background: linear-gradient(160deg, var(--vert) 0%, var(--vert-med) 100%);
+  padding: 6rem 2rem 5rem;
+  text-align: center;
+  color: #fff;
+  position: relative;
+}
+
+.heroLogo {
+  width: 100px; height: 100px;
+  border-radius: 50%; object-fit: cover;
+  border: 4px solid rgba(255,255,255,0.25);
+  margin-bottom: 1.5rem;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+.tag {
+  display: inline-block;
+  font-size: 0.72rem; letter-spacing: 0.16em;
+  text-transform: uppercase; color: #A5D6A7;
+  font-weight: 600; padding: 0.3rem 1rem;
+  background: rgba(255,255,255,0.1); border-radius: 20px;
+  margin-bottom: 1.2rem;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 700; color: #fff;
+  margin-bottom: 1rem; line-height: 1.2;
+}
+
+.hero h1 em { color: #A5D6A7; font-style: italic; }
+
+.hero p {
+  font-size: 0.95rem; color: rgba(255,255,255,0.65);
+  letter-spacing: 0.04em;
+}
+
+.container {
+  max-width: 860px; margin: 0 auto;
+  padding: 5rem 2rem;
+  display: flex; flex-direction: column; gap: 3.5rem;
+}
+
+.block h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.7rem; color: var(--vert);
+  margin-bottom: 1.2rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 2px solid var(--vert-pale);
+}
+
+.block p {
+  font-size: 0.97rem; line-height: 1.85;
+  color: var(--texte-soft); margin-bottom: 1rem;
+}
+
+.block p strong { color: var(--vert); font-weight: 600; }
+
+.infoGrid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 0; border: 1px solid var(--gris-line);
+  border-radius: 8px; overflow: hidden;
+}
+
+.infoItem {
+  padding: 1rem 1.4rem;
+  border-bottom: 1px solid var(--gris-line);
+  border-right: 1px solid var(--gris-line);
+  background: var(--vert-tint);
+}
+
+.infoItem:nth-child(even) { background: #fff; border-right: none; }
+.infoItem:nth-last-child(-n+2) { border-bottom: none; }
+
+.infoItem span {
+  display: block; font-size: 0.64rem;
+  text-transform: uppercase; letter-spacing: 0.1em;
+  color: #aaa; margin-bottom: 0.3rem;
+}
+
+.infoItem strong {
+  font-size: 0.87rem; color: var(--texte);
+  font-weight: 600; line-height: 1.45;
+}
+
+@media (max-width: 600px) {
+  .infoGrid { grid-template-columns: 1fr; }
+  .infoItem { border-right: none; }
+  .infoItem:nth-last-child(-n+2) { border-bottom: 1px solid var(--gris-line); }
+  .infoItem:last-child { border-bottom: none; }
+}
